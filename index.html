@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>USDA Food Access Design Study | Cliff K. Mutegi</title>
+  <style>
+    :root {
+      --primary: #2b6cb0;
+      --dark: #1a365d;
+      --muted: #4a5568;
+      --bg: #f7fafc;
+      --card: #ffffff;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: #2d3748;
+      background: var(--bg);
+    }
+    header {
+      background: linear-gradient(135deg, var(--dark), var(--primary));
+      color: white;
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+    }
+    header h1 { font-size: 1.75rem; margin-bottom: 0.4rem; }
+    header p { opacity: 0.9; font-size: 1rem; }
+    .container { max-width: 960px; margin: 0 auto; padding: 1.5rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 1.25rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    }
+    h2 { color: var(--dark); font-size: 1.25rem; margin-bottom: 0.75rem; border-bottom: 2px solid var(--primary); padding-bottom: 0.3rem; }
+    h3 { color: var(--primary); font-size: 1.05rem; margin: 1rem 0 0.4rem; }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .btn {
+      display: inline-block;
+      background: var(--primary);
+      color: white !important;
+      padding: 0.6rem 1.2rem;
+      border-radius: 6px;
+      font-weight: 600;
+      margin: 0.4rem 0.4rem 0.4rem 0;
+      text-decoration: none !important;
+    }
+    .btn:hover { background: var(--dark); }
+    .btn-outline {
+      background: transparent;
+      color: var(--primary) !important;
+      border: 2px solid var(--primary);
+    }
+    .btn-outline:hover { background: var(--primary); color: white !important; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; }
+    .fig-card img { width: 100%; border-radius: 6px; border: 1px solid var(--border); }
+    .fig-card p { font-size: 0.85rem; color: var(--muted); margin-top: 0.4rem; }
+    ul { padding-left: 1.3rem; margin: 0.5rem 0; }
+    li { margin-bottom: 0.3rem; }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+      margin-top: 2rem;
+    }
+    .meta { font-size: 0.9rem; color: #718096; margin-bottom: 1rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>USDA Food Access Design Study</h1>
+    <p>Visualization Tool for Exploring Historical Patterns in U.S. Food Access</p>
+    <p style="margin-top:0.6rem;font-size:0.9rem;">CIS 671 – Information Visualization &nbsp;|&nbsp; Cliff K. Mutegi &nbsp;|&nbsp; December 2026</p>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>Stakeholder Report</h2>
+      <p class="meta">Complete Design Study Lite covering Learning, Winnowing, 5Ws Task Characterization, Low-Fidelity Prototype, Implementation, Deployment, Iteration, and dual Reflection.</p>
+      <a class="btn" href="Module3_DesignStudy_FoodAccess_Final.pdf" target="_blank">Download Full PDF Report</a>
+      <a class="btn btn-outline" href="https://github.com/cliffmutegi/infoViz-usda-food-access-study" target="_blank">View GitHub Repository</a>
+    </div>
+
+    <div class="card">
+      <h2>Target Problem</h2>
+      <p><strong>Where and for whom is low food access most severe when measured against vehicle barriers, and what state- and county-level patterns can guide targeted interventions?</strong></p>
+      <p style="margin-top:0.6rem;">Focus: children and low-income populations under urban-proximate (½-/1-mile) and rural (10-/20-mile) distance thresholds, using the ~2010 USDA Food Access Research Atlas baseline.</p>
+    </div>
+
+    <div class="card">
+      <h2>Core Visualizations</h2>
+      <div class="grid">
+        <div class="fig-card">
+          <img src="figures/fig1_top_states_low_access.png" alt="Top 15 states by low food access share" />
+          <p><strong>Figure 2</strong> – Top 15 states by % population with low food access (1-mile). Supports Task A.</p>
+        </div>
+        <div class="fig-card">
+          <img src="figures/fig2_vehicle_vs_access.png" alt="Vehicle barriers vs low access scatter" />
+          <p><strong>Figure 3</strong> – Vehicle non-ownership vs. low-access rate (color = low-income share). Supports Task B.</p>
+        </div>
+        <div class="fig-card">
+          <img src="figures/fig3_subgroup_comparison.png" alt="Subgroup comparison in high-need states" />
+          <p><strong>Figure 4</strong> – Subgroup rates (All / Children / Low-Income) in high-need Southern states.</p>
+        </div>
+        <div class="fig-card">
+          <img src="figures/fig5_top_child_counties.png" alt="Top child low-access counties" />
+          <p><strong>Figure 6</strong> – Highest child low-access rates among counties >50k population.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Key Policy Takeaways</h2>
+      <ul>
+        <li><strong>Dual-track interventions:</strong> store-attraction / healthy corner stores for high 1-mile areas; mobile markets & rural grocery support for high 10-mile areas.</li>
+        <li><strong>Pair spatial solutions with mobility supports</strong> (transit, ride-share, SNAP online delivery) in counties that show both high vehicle barriers and high low-income low-access.</li>
+        <li><strong>Maximize absolute impact</strong> by focusing child nutrition programs on populous counties that also have elevated child low-access rates.</li>
+        <li><strong>Update the baseline</strong> with post-2015/2019 Atlas data and network distances to evaluate policy progress.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Low-Fidelity Prototype</h2>
+      <img src="figures/prototype_sketch.jpg" alt="Low-fidelity dashboard prototype" style="width:100%;border-radius:6px;border:1px solid var(--border);" />
+      <p style="font-size:0.85rem;color:var(--muted);margin-top:0.5rem;">Figure 1 – Early dashboard sketch combining ranked state bars (Task A), vehicle-access scatter (Task B), geographic context, and reusable distance / subgroup filters.</p>
+    </div>
+  </div>
+
+  <footer>
+    Data: CORGIS Food Access (USDA ERS Food Access Research Atlas). &nbsp;·&nbsp; Report & visualizations © 2026 Cliff K. Mutegi<br/>
+    CIS 671 Information Visualization – Design Study Lite
+  </footer>
+</body>
+</html>
